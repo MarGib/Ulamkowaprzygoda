@@ -1,20 +1,26 @@
 # Ułamkowa Przygoda
 
-Gra do nauki ułamków dla klasy 5.
+An interactive workbook for learning fractions, aimed at grade 5. The app is in Polish.
 
-A game for learning fractions, aimed at grade 5. The app is in Polish.
+**Aplikacja / Live app:** https://margib.github.io/Ulamkowaprzygoda/
+
+*Interaktywny zeszyt ćwiczeń z ułamków zwykłych dla klasy 5.*
+
+## Topics
+
+- Adding, subtracting, multiplying and dividing fractions
+- Converting improper fractions to mixed numbers and back
+- Comparing fractions
 
 ## Run locally
 
-Requires Node.js.
+Built with React, TypeScript and Vite. Requires Node.js.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Built with React, TypeScript and Vite.
-
 ## License
 
-MIT
+[MIT](LICENSE)
